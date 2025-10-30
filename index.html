@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>HTTP Posts</title>
+	<script src="/script.js" defer></script>
+</head>
+
+<body>
+	<!-- Getting a post by id -->
+
+	<div>
+		<h2>Get Post By ID</h2>
+		<input type="number" id="postIDInput" value="4" name="postID" />
+		<button type="submit" id="getPostButton">Submit</button>
+
+		<div id="postDiv"></div>
+	</div>
+
+	<!-- Getting all the posts -->
+
+	<div>
+		<h2>Get Posts</h2>
+		<button type="submit" id="getPostsButton">Submit</button>
+		<ol id="postsList"></ol>
+	</div>
+
+	<!-- Posting a new post -->
+
+	<div>
+		<h2>Make Post</h2>
+		<input type="text" id="postTitle" placeholder="Post Title">
+		<textarea id="postBody" placeholder="post body"></textarea>
+		<input type="number" id="userID" placeholder="userID">
+		<button type="submit" id="postButton">Submit Post</button>
+		<div id="newPost"></div>
+	</div>
+
+	<!-- Putting a post -->
+
+	<div>
+		<h2>Put Post</h2>
+		<input type="text" id="putTitle" placeholder="Put Title">
+		<textarea id="putBody" placeholder="put body"></textarea>
+		<input type="number" id="putUserID" placeholder="putUserID">
+		<input type="number" id="putID" placeholder="putID">
+		<button type="submit" id="putButton">Submit Put</button>
+		<div id="newPut"></div>
+	</div>
+
+	<!-- Patching a post -->
+
+	<div>
+		<h2>Patch Post</h2>
+		<input type="text" id="patchTitle" placeholder="patch Title">
+		<input type="number" id="patchID" placeholder="patchID">
+		<button type="submit" id="patchButton">Submit Patch</button>
+		<div id="newPatch"></div>
+	</div>
+</body>
+
+</html>
